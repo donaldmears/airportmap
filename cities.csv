@@ -1,0 +1,693 @@
+Code,City,Region,CountryCode,CityType
+LCG,A Coruna,Spain,ES,International
+AAL,Aalborg,Denmark,DK,International
+YXX,Abbotsford,BC,CA,Domestic
+ABR,Aberdeen,SD,US,Domestic
+ABZ,Aberdeen,United Kingdom,GB,International
+ABJ,Abidjan,Cote d Ivoire,CI,International
+ABV,Abuja,Nigeria,NG,International
+ACA,Acapulco,Mexico,MX,International
+ACC,Accra,Ghana,GH,International
+ADD,Addis Ababa,Ethiopia,ET,International
+AGU,Aguascalientes,Mexico,MX,International
+ABY,Albany,GA,US,Domestic
+ALB,Albany,NY,US,Domestic
+ABQ,Albuquerque,NM,US,Domestic
+AES,Alesund,Norway,NO,International
+AEX,Alexandria,LA,US,Domestic
+ALC,Alicante,Spain,ES,International
+ABE,Allentown,PA,US,Domestic
+APN,Alpena,MI,US,Domestic
+AMM,Amman,Jordan,JO,International
+AMS,Amsterdam,Netherlands,NL,International
+ANC,Anchorage,AK,US,Domestic
+TNR,Antananarivo,Madagascar,MG,International
+ANU,Antigua,Antigua and Barbuda,AG,International
+ANF,Antofagasta,Chile,CL,International
+AOJ,Aomori,Japan,JP,International
+ATW,Appleton,WI,US,Domestic
+AJU,Aracaju,Brazil,SE,International
+AQP,Arequipa,Peru,PE,International
+AUA,Aruba,Aruba,AW,International
+AVL,Asheville/Hendersonv.,NC,US,Domestic
+ASE,Aspen,CO,US,Domestic
+AHN,Athens,GA,US,Domestic
+ATH,Athens,Greece,GR,International
+ATL,Atlanta,GA,US,Domestic
+AKL,Auckland,New Zealand,NZ,International
+AGS,Augusta,GA,US,Domestic
+AUS,Austin,TX,US,Domestic
+BAH,Bahrain,Bahrain,BH,International
+BWI,Baltimore,MD,US,Domestic
+BKO,Bamako,Mali,ML,International
+BKK,Bangkok,Thailand,TH,International
+BGR,Bangor,ME,US,Domestic
+BGF,Bangui,Central African Republic,CF,International
+BAV,Baotou,China,CN,International
+BGI,Barbados/Bridgetown,Barbados,BB,International
+BCN,Barcelona,Spain,ES,International
+BRI,Bari,Italy,IT,International
+BAQ,Barranquilla,Colombia,CO,International
+BSL,Basel/Mulhouse,Switzerland,CH,International
+BTR,Baton Rouge,LA,US,Domestic
+BED,Bedford,MA,US,Domestic
+PEK,Beijing,China,CN,International
+PKX,Beijing,China,CN,International
+BJS,Beijing City,China,CN,International
+BEL,Belem,Brazil,PA,International
+BHD,Belfast,United Kingdom,GB,International
+BEG,Belgrade,Serbia,RS,International
+BZE,Belize City,Belize,BZ,International
+CNF,Belo Horizonte,Brazil,MG,International
+BJI,Bemidji,MN,US,Domestic
+BLR,Bengaluru,India,IN,International
+BGO,Bergen,Norway,NO,International
+BER,Berlin,Germany,DE,International
+BDA,Bermuda,Bermuda,BM,International
+BIQ,Biarritz,France,FR,International
+BIO,Bilbao,Spain,ES,International
+BIL,Billings,MT,US,Domestic
+BLL,Billund,Denmark,DK,International
+BGM,Binghamton,NY,US,Domestic
+BHM,Birmingham,AL,US,Domestic
+BHX,Birmingham,United Kingdom,GB,International
+BIS,Bismarck,ND,US,Domestic
+BMG,Bloomington,IN,US,Domestic
+BMI,Bloomington/Normal,IL,US,Domestic
+BOG,Bogota,Colombia,CO,International
+BOI,Boise,ID,US,Domestic
+BLQ,Bologna,Italy,IT,International
+BON,Bonaire,Bonaire,BQ,International
+BOD,Bordeaux,France,FR,International
+BOS,Boston,MA,US,Domestic
+BZN,Bozeman,MT,US,Domestic
+BRD,Brainerd,MN,US,Domestic
+BSB,Brasilia,Brazil,DF,International
+BZV,Brazzaville,Congo,CG,International
+BRE,Bremen,Germany,DE,International
+BES,Brest,France,FR,International
+BDS,Brindisi,Italy,IT,International
+BNE,Brisbane,Australia,QL,International
+BRS,Bristol,United Kingdom,GB,International
+TRI,Bristol/Johnson/Kingsp,TN,US,Domestic
+BQK,Brunswick,GA,US,Domestic
+BRU,Brussels,Belgium,BE,International
+BGA,Bucaramanga,Colombia,CO,International
+OTP,Bucharest,Romania,RO,International
+BUH,Bucharest,Romania,RO,International
+BUD,Budapest,Hungary,HU,International
+AEP,Buenos Aires,Argentina,BA,International
+EZE,Buenos Aires,Argentina,BA,International
+BUE,Buenos Aires,Argentina,AR,International
+BUF,Buffalo,NY,US,Domestic
+BJM,Bujumbura,Burundi,BI,International
+IFP,Bullhead City,AZ,US,Domestic
+BUR,Burbank,CA,US,Domestic
+BTV,Burlington,VT,US,Domestic
+PUS,Busan,Korea; Republic of,KR,International
+BTM,Butte,MT,US,Domestic
+CAG,Cagliari,Italy,IT,International
+CAI,Cairo,Egypt,EG,International
+CJC,Calama,Chile,CL,International
+YYC,Calgary,AB,CA,Domestic
+CLO,Cali,Colombia,CO,International
+CPE,Campeche,Mexico,MX,International
+CGR,Campo Grande,Brazil,MS,International
+CUN,Cancun,Mexico,MX,International
+CPT,Cape Town,South Africa,ZA,International
+CWL,Cardiff,United Kingdom,GB,International
+CTG,Cartagena,Colombia,CO,International
+CMN,Casablanca,Morocco,MA,International
+CTA,Catania,Italy,IT,International
+CDC,Cedar City,UT,US,Domestic
+CID,Cedar Rapids,IA,US,Domestic
+CMI,Champaign/Urbana,IL,US,Domestic
+CGQ,Changchun,China,CN,International
+CSX,Changsha,China,CN,International
+CHS,Charleston,SC,US,Domestic
+CRW,Charleston,WV,US,Domestic
+CLT,Charlotte,NC,US,Domestic
+CHO,Charlottesville,VA,US,Domestic
+CHA,Chattanooga,TN,US,Domestic
+CTM,Chetumal,Mexico,MX,International
+CNX,Chiang Mai,Thailand,TH,International
+ORD,Chicago,IL,US,Domestic
+MDW,Chicago,IL,US,Domestic
+CHI,Chicago Area Airports,IL,US,Domestic
+CIX,Chiclayo,Peru,PE,International
+CUU,Chihuahua,Mexico,MX,International
+CKG,Chongqing,China,CN,International
+CVG,Cincinnati,OH,US,Domestic
+CME,Ciudad del Carmen,Mexico,MX,International
+CEN,Ciudad Obregon,Mexico,MX,International
+CFE,Clermont-Ferrand,France,FR,International
+BKL,Cleveland,OH,US,Domestic
+CLE,Cleveland,OH,US,Domestic
+CLL,College Station,TX,US,Domestic
+COS,Colorado Springs,CO,US,Domestic
+CAE,Columbia,SC,US,Domestic
+COU,Columbia,MO,US,Domestic
+GTR,Columbus,MS,US,Domestic
+CMH,Columbus,OH,US,Domestic
+CSG,Columbus,GA,US,Domestic
+YQQ,Comox,BC,CA,Domestic
+CKY,Conakry,Guinea,GN,International
+CCP,Concepcion,Chile,CL,International
+CPH,Copenhagen,Denmark,DK,International
+COR,Cordoba,Argentina,CD,International
+ORK,Cork,Ireland,IE,International
+COO,Cotonou,Benin,BJ,International
+CZM,Cozumel,Mexico,MX,International
+CUC,Cucuta,Colombia,CO,International
+CUE,Cuenca,Ecuador,EC,International
+CGB,Cuiaba,Brazil,MT,International
+CUL,Culiacan,Mexico,MX,International
+CUR,Curacao,Curacao,CW,International
+CWB,Curitiba,Brazil,PR,International
+CUZ,Cusco,Peru,PE,International
+DAD,Da Nang,Vietnam,VN,International
+TAE,Daegu,Korea; Republic of,KR,International
+DSS,Dakar,Senegal,SN,International
+DLC,Dalian,China,CN,International
+DAL,Dallas,TX,US,Domestic
+DFW,Dallas/Ft Worth,TX,US,Domestic
+DMM,Dammam,Saudi Arabia,SA,International
+DAR,Dar es Salaam,Tanzania,TZ,International
+DAY,Dayton,OH,US,Domestic
+DAB,Daytona Beach,FL,US,Domestic
+DEL,Delhi,India,IN,International
+DPS,Denpasar-Bali,Indonesia,ID,International
+DEN,Denver,CO,US,Domestic
+DSM,Des Moines,IA,US,Domestic
+VPS,Destin-Fort Walton Beach,FL,US,Domestic
+DTW,Detroit,MI,US,Domestic
+JIB,Djibouti,Djibouti,DJ,International
+DHN,Dothan,AL,US,Domestic
+DLA,Douala,Cameroon,CM,International
+DXB,Dubai,United Arab Emirates,AE,International
+DUB,Dublin,Ireland,IE,International
+DBV,Dubrovnik,Croatia,HR,International
+DUS,Duesseldorf,Germany,DE,International
+DLH,Duluth,MN,US,Domestic
+DGO,Durango,Mexico,MX,International
+MME,Durham,United Kingdom,GB,International
+IPC,Easter Island,Chile,CL,International
+EDI,Edinburgh,United Kingdom,GB,International
+YEG,Edmonton,AB,CA,Domestic
+ELP,El Paso,TX,US,Domestic
+EKO,Elko,NV,US,Domestic
+ELM,Elmira/Corning,NY,US,Domestic
+EBB,Entebbe,Uganda,UG,International
+ESC,Escanaba,MI,US,Domestic
+EUG,Eugene,OR,US,Domestic
+EVV,Evansville,IN,US,Domestic
+FAI,Fairbanks,AK,US,Domestic
+FAR,Fargo,ND,US,Domestic
+FAO,Faro,Portugal,PT,International
+FAY,Fayetteville,NC,US,Domestic
+XNA,Fayetteville/Springd.,AR,US,Domestic
+FSC,Figari,France,FR,International
+FLR,Florence,Italy,IT,International
+FLN,Florianopolis,Brazil,SC,International
+FLL,Fort Lauderdale,FL,US,Domestic
+YMM,Fort McMurray,AB,CA,Domestic
+RSW,Fort Myers,FL,US,Domestic
+YXJ,Fort St John,BC,CA,Domestic
+FWA,Fort Wayne,IN,US,Domestic
+AFW,Fort Worth,TX,US,Domestic
+FOR,Fortaleza,Brazil,CE,International
+IGU,Foz do Iguacu,Brazil,PR,International
+FRA,Frankfurt,Germany,DE,International
+FNA,Freetown,Sierra Leone,SL,International
+FAT,Fresno,CA,US,Domestic
+FUK,Fukuoka,Japan,JP,International
+FOC,Fuzhou,China,CN,International
+GNV,Gainesville,FL,US,Domestic
+GDN,Gdansk,Poland,PL,International
+GVA,Geneva,Switzerland,CH,International
+GOA,Genoa,Italy,IT,International
+GGT,George Town,Bahamas,BS,International
+GLA,Glasgow,United Kingdom,GB,International
+GYN,Goiania,Brazil,GO,International
+GOT,Goteborg,Sweden,SE,International
+LPA,Gran Canaria,Spain,ES,International
+GCM,Grand Cayman,Cayman Islands,KY,International
+GFK,Grand Forks,ND,US,Domestic
+GJT,Grand Junction,CO,US,Domestic
+GRR,Grand Rapids,MI,US,Domestic
+YQU,Grande Prairie,AB,CA,Domestic
+GTF,Great Falls,MT,US,Domestic
+GRB,Green Bay,WI,US,Domestic
+GSO,Greensboro/High Point,NC,US,Domestic
+GSP,Greenville/Spartanburg,SC,US,Domestic
+GND,Grenada,Grenada,GD,International
+GDL,Guadalajara,Mexico,MX,International
+GUM,Guam,Guam,GU,International
+CAN,Guangzhou,China,CN,International
+GUA,Guatemala City,Guatemala,GT,International
+GYE,Guayaquil,Ecuador,EC,International
+KWL,Guilin,China,CN,International
+KWE,Guiyang,China,CN,International
+GPT,Gulfport/Biloxi,MS,US,Domestic
+SUN,Hailey/Sun Valley,ID,US,Domestic
+YHZ,Halifax,NS,CA,Domestic
+HAM,Hamburg,Germany,DE,International
+HAJ,Hannover,Germany,DE,International
+HAN,Hanoi,Vietnam,VN,International
+HRE,Harare,Zimbabwe,ZW,International
+HRB,Harbin,China,CN,International
+HRL,Harlingen,TX,US,Domestic
+MDT,Harrisburg,PA,US,Domestic
+BDL,Hartford/Windsor Locks,CT,US,Domestic
+HAV,Havana,Cuba,CU,International
+HDN,Hayden,CO,US,Domestic
+HFE,Hefei,China,CN,International
+HLN,Helena,MT,US,Domestic
+HEL,Helsinki,Finland,FI,International
+HMO,Hermosillo,Mexico,MX,International
+HIB,Hibbing/Chisholm,MN,US,Domestic
+ITO,Hilo,HI,US,Domestic
+HHH,Hilton Head Island,SC,US,Domestic
+SGN,Ho Chi Minh City,Vietnam,VN,International
+HKG,Hong Kong,Hong Kong,HK,International
+HNL,Honolulu,HI,US,Domestic
+HOU,Houston,TX,US,Domestic
+IAH,Houston,TX,US,Domestic
+QHO,Houston Area Airports,TX,US,Domestic
+HUX,Huatulco,Mexico,MX,International
+HUY,Humberside,United Kingdom,GB,International
+HSV,Huntsville,AL,US,Domestic
+HYD,Hyderabad,India,IN,International
+IBZ,Ibiza,Spain,ES,International
+IDA,Idaho Falls,ID,US,Domestic
+IOS,Ilheus,Brazil,BA,International
+IND,Indianapolis,IN,US,Domestic
+INL,International Falls,MN,US,Domestic
+INV,Inverness,United Kingdom,GB,International
+IQT,Iquitos,Peru,PE,International
+HER,Irakleion,Greece,GR,International
+IMT,Iron Mountain/Kingsfd.,MI,US,Domestic
+IST,Istanbul,Turkiye,TR,International
+ITH,Ithaca,NY,US,Domestic
+ZIH,Ixtapa/Zihuatanejo,Mexico,MX,International
+JAC,Jackson,WY,US,Domestic
+JAN,Jackson,MS,US,Domestic
+OAJ,Jacksonville,NC,US,Domestic
+JAX,Jacksonville,FL,US,Domestic
+CGK,Jakarta,Indonesia,ID,International
+JED,Jeddah,Saudi Arabia,SA,International
+TNA,Jinan,China,CN,International
+JPA,Joao Pessoa,Brazil,PB,International
+JNB,Johannesburg,South Africa,ZA,International
+JNU,Juneau,AK,US,Domestic
+KOJ,Kagoshima,Japan,JP,International
+OGG,Kahului,HI,US,Domestic
+AZO,Kalamazoo/Battle Creek,MI,US,Domestic
+FCA,Kalispell,MT,US,Domestic
+YKA,Kamloops,BC,CA,Domestic
+MCI,Kansas City,MO,US,Domestic
+MKC,Kansas City,MO,US,Domestic
+YLW,Kelowna,BC,CA,Domestic
+EYW,Key West,FL,US,Domestic
+KGL,Kigali,Rwanda,RW,International
+JRO,Kilimanjaro,Tanzania,TZ,International
+KIN,Kingston,Jamaica,JM,International
+FIH,Kinshasa,Rep Dem of the Congo,CD,International
+KIS,Kisumu,Kenya,KE,International
+KTT,Kittila,Finland,FI,International
+PLQ,Klaipeda/Palanga,Lithuania,LT,International
+TYS,Knoxville,TN,US,Domestic
+KMQ,Komatsu,Japan,JP,International
+KOA,Kona,HI,US,Domestic
+KRK,Krakow,Poland,PL,International
+KRS,Kristiansand,Norway,NO,International
+KTI,Krong Ta Khmau,Cambodia,KH,International
+KUL,Kuala Lumpur,Malaysia,MY,International
+KMJ,Kumamoto,Japan,JP,International
+KMG,Kunming,China,CN,International
+KWI,Kuwait,Kuwait,KW,International
+LAP,La Paz,Mexico,MX,International
+LFT,Lafayette,LA,US,Domestic
+LOS,Lagos,Nigeria,NG,International
+SUF,Lamezia Terme,Italy,IT,International
+LAN,Lansing,MI,US,Domestic
+ACE,Lanzarote,Spain,ES,International
+LHW,Lanzhou,China,CN,International
+LCA,Larnaca,Cyprus,CY,International
+LAS,Las Vegas,NV,US,Domestic
+LBA,Leeds/Bradford,United Kingdom,GB,International
+BJX,Leon/Guanajuato,Mexico,MX,International
+LWS,Lewiston,ID,US,Domestic
+LEX,Lexington,KY,US,Domestic
+LIR,Liberia,Costa Rica,CR,International
+LBV,Libreville,Gabon,GA,International
+LIH,Lihue,HI,US,Domestic
+LLW,Lilongwe,Malawi,MW,International
+LIM,Lima,Peru,PE,International
+LNK,Lincoln,NE,US,Domestic
+LPI,Linkoping,Sweden,SE,International
+LIS,Lisbon,Portugal,PT,International
+LIT,Little Rock,AR,US,Domestic
+LJU,Ljubljana,Slovenia,SI,International
+LFW,Lome,Togo,TG,International
+LCY,London,United Kingdom,GB,International
+LGW,London,United Kingdom,GB,International
+LHR,London,United Kingdom,GB,International
+YXU,London,ON,CA,Domestic
+STN,London,United Kingdom,GB,International
+LON,London Area Airports,United Kingdom,GB,International
+LDB,Londrina,Brazil,PR,International
+LGB,Long Beach,CA,US,Domestic
+LAX,Los Angeles,CA,US,Domestic
+LMM,Los Mochis,Mexico,MX,International
+SDF,Louisville,KY,US,Domestic
+LAD,Luanda,Angola,AO,International
+LUN,Lusaka,Zambia,ZM,International
+LUX,Luxembourg,Luxembourg,LU,International
+LYS,Lyon,France,FR,International
+MFM,Macau,Macao,MO,International
+MCZ,Maceio,Brazil,AL,International
+MSN,Madison,WI,US,Domestic
+MAD,Madrid,Spain,ES,International
+SSG,Malabo,Equatorial Guinea,GQ,International
+AGP,Malaga,Spain,ES,International
+MLE,Male,Maldives,MV,International
+MLA,Malta,Malta,MT,International
+MAO,Manaus,Brazil,AM,International
+MAN,Manchester,United Kingdom,GB,International
+ZLO,Manzanillo,Mexico,MX,International
+MPM,Maputo,Mozambique,MZ,International
+MGF,Maringa,Brazil,PR,International
+MQT,Marquette,MI,US,Domestic
+RAK,Marrakech,Morocco,MA,International
+MRS,Marseille,France,FR,International
+MHH,Marsh Harbour,Bahamas,BS,International
+MVY,Marthas Vineyard,MA,US,Domestic
+MZT,Mazatlan,Mexico,MX,International
+MFE,McAllen/Mission,TX,US,Domestic
+MDE,Medellin,Colombia,CO,International
+MFR,Medford,OR,US,Domestic
+MEL,Melbourne,Australia,VI,International
+MLB,Melbourne,FL,US,Domestic
+MEM,Memphis,TN,US,Domestic
+MDZ,Mendoza,Argentina,MD,International
+MID,Merida,Mexico,MX,International
+NLU,Mexico City,Mexico,MX,International
+MEX,Mexico City,Mexico,MX,International
+MIA,Miami,FL,US,Domestic
+MFL,Miami Area Airports,FL,US,Domestic
+MAF,Midland,TX,US,Domestic
+LIN,Milan,Italy,IT,International
+MXP,Milan,Italy,IT,International
+MIL,Milan Area Airports,Italy,IT,International
+MKE,Milwaukee,WI,US,Domestic
+MTT,Minatitlan,Mexico,MX,International
+MSP,Minneapolis/St. Paul,MN,US,Domestic
+MOT,Minot,ND,US,Domestic
+MSO,Missoula,MT,US,Domestic
+MOB,Mobile,AL,US,Domestic
+MLI,Moline,IL,US,Domestic
+MBA,Mombasa,Kenya,KE,International
+YQM,Moncton,NB,CA,Domestic
+MLU,Monroe,LA,US,Domestic
+ROB,Monrovia,Liberia,LR,International
+MBJ,Montego Bay,Jamaica,JM,International
+MTY,Monterrey,Mexico,MX,International
+MVD,Montevideo,Uruguay,UY,International
+MGM,Montgomery,AL,US,Domestic
+MPL,Montpellier,France,FR,International
+YUL,Montreal,QC,CA,Domestic
+MTJ,Montrose,CO,US,Domestic
+MLM,Morelia,Mexico,MX,International
+BOM,Mumbai,India,IN,International
+MUC,Munich,Germany,DE,International
+JMK,Mykonos,Greece,GR,International
+MYR,Myrtle Beach,SC,US,Domestic
+NDJ,NDjamena,Chad,TD,International
+NGS,Nagasaki,Japan,JP,International
+NGO,Nagoya,Japan,JP,International
+NBO,Nairobi,Kenya,KE,International
+YCD,Nanaimo,BC,CA,Domestic
+KHN,Nanchang,China,CN,International
+NKG,Nanjing,China,CN,International
+NNG,Nanning,China,CN,International
+NTE,Nantes,France,FR,International
+ACK,Nantucket,MA,US,Domestic
+NAP,Naples,Italy,IT,International
+BNA,Nashville,TN,US,Domestic
+NAS,Nassau,Bahamas,BS,International
+NAT,Natal,Brazil,RN,International
+NVT,Navegantes,Brazil,SC,International
+MSY,New Orleans,LA,US,Domestic
+JFK,New York,NY,US,Domestic
+LGA,New York,NY,US,Domestic
+EWR,New York,NJ,US,Domestic
+NYC,New York Area Airports,NY,US,Domestic
+NCL,Newcastle,United Kingdom,GB,International
+CXR,Nha Trang,Vietnam,VN,International
+NIM,Niamey,Niger,NE,International
+NCE,Nice,France,FR,International
+KIJ,Niigata,Japan,JP,International
+ORF,Norfolk,VA,US,Domestic
+ELH,North Eleuthera,Bahamas,BS,International
+NWI,Norwich,United Kingdom,GB,International
+NKC,Nouakchott,Mauritania,MR,International
+NUE,Nuremberg,Germany,DE,International
+OAK,Oakland,CA,US,Domestic
+OAX,Oaxaca,Mexico,MX,International
+OKJ,Okayama,Japan,JP,International
+OKA,Okinawa,Japan,JP,International
+OKC,Oklahoma City,OK,US,Domestic
+OLB,Olbia,Italy,IT,International
+OMA,Omaha,NE,US,Domestic
+ONT,Ontario,CA,US,Domestic
+MCO,Orlando,FL,US,Domestic
+KIX,Osaka,Japan,JP,International
+OSL,Oslo,Norway,NO,International
+YOW,Ottawa,ON,CA,Domestic
+OUA,Ouagadougou,Burkina Faso,BF,International
+PMO,Palermo,Italy,IT,International
+PSP,Palm Springs,CA,US,Domestic
+PMI,Palma de Mallorca,Spain,ES,International
+PTY,Panama City,Panama,PA,International
+ECP,Panama City,FL,US,Domestic
+CDG,Paris,France,FR,International
+PAR,Paris Area Airports,France,FR,International
+PSC,Pasco,WA,US,Domestic
+PUF,Pau,France,FR,International
+PLN,Pellston,MI,US,Domestic
+PEN,Penang,Malaysia,MY,International
+PNS,Pensacola,FL,US,Domestic
+PEI,Pereira,Colombia,CO,International
+PHL,Philadelphia,PA,US,Domestic
+PNH,Phnom Penh,Cambodia,KH,International
+PHX,Phoenix,AZ,US,Domestic
+PQC,Phu Quoc Island,Vietnam,VN,International
+HKT,Phuket,Thailand,TH,International
+PIT,Pittsburgh,PA,US,Domestic
+PIU,Piura,Peru,PE,International
+PIH,Pocatello,ID,US,Domestic
+PTP,Pointe-a-Pitre,Guadeloupe,GP,International
+PNR,Pointe-Noire,Congo,CG,International
+PTK,Pontiac,MI,US,Domestic
+PDX,Portland,OR,US,Domestic
+PWM,Portland,ME,US,Domestic
+OPO,Porto,Portugal,PT,International
+POA,Porto Alegre,Brazil,RS,International
+BPS,Porto Seguro,Brazil,BA,International
+POZ,Poznan,Poland,PL,International
+PRG,Prague,Czech Republic,CZ,International
+YXS,Prince George,BC,CA,Domestic
+PVD,Providence,RI,US,Domestic
+PLS,Providenciales,Turks and Caicos Islands,TC,International
+PVU,Provo,UT,US,Domestic
+PXM,Puerto Escondido,Mexico,MX,International
+PMC,Puerto Montt,Chile,CL,International
+PNT,Puerto Natales,Chile,CL,International
+POP,Puerto Plata,Dominican Republic,DO,International
+PVR,Puerto Vallarta,Mexico,MX,International
+PUQ,Punta Arenas,Chile,CL,International
+PUJ,Punta Cana,Dominican Republic,DO,International
+TAO,Qingdao,China,CN,International
+YQB,Quebec,QC,CA,Domestic
+QRO,Queretaro,Mexico,MX,International
+UIO,Quito,Ecuador,EC,International
+RBA,Rabat,Morocco,MA,International
+RDU,Raleigh/Durham,NC,US,Domestic
+RAP,Rapid City,SD,US,Domestic
+REC,Recife,Brazil,PE,International
+RDM,Redmond/Bend,OR,US,Domestic
+REG,Reggio di Calabria,Italy,IT,International
+YQR,Regina,SK,CA,Domestic
+RNS,Rennes,France,FR,International
+RNO,Reno,NV,US,Domestic
+KEF,Reykjavik,Iceland,IS,International
+RHI,Rhinelander,WI,US,Domestic
+RHO,Rhodes,Greece,GR,International
+RIC,Richmond,VA,US,Domestic
+RIX,Riga,Latvia,LV,International
+SDU,Rio de Janeiro,Brazil,RJ,International
+GIG,Rio de Janeiro,Brazil,RJ,International
+RIO,Rio de Janeiro,Brazil,BR,International
+RUH,Riyadh,Saudi Arabia,SA,International
+ROA,Roanoke,VA,US,Domestic
+RTB,Roatan,Honduras,HN,International
+ROC,Rochester,NY,US,Domestic
+RST,Rochester,MN,US,Domestic
+FCO,Rome,Italy,IT,International
+ROM,Rome,Italy,IT,International
+RVN,Rovaniemi,Finland,FI,International
+SMF,Sacramento,CA,US,Domestic
+MBS,Saginaw/Midland/Bay C.,MI,US,Domestic
+SLC,Salt Lake City,UT,US,Domestic
+SSA,Salvador,Brazil,BA,International
+ADZ,San Andres Island,Colombia,CO,International
+SAT,San Antonio,TX,US,Domestic
+SAN,San Diego,CA,US,Domestic
+SFO,San Francisco,CA,US,Domestic
+SJC,San Jose,CA,US,Domestic
+SJO,San Jose,Costa Rica,CR,International
+SJD,San Jose del Cabo,Mexico,MX,International
+SJU,San Juan,Puerto Rico,PR,International
+SLP,San Luis Potosi,Mexico,MX,International
+SAP,San Pedro Sula,Honduras,HN,International
+SAL,San Salvador,El Salvador,SV,International
+SNA,Santa Ana,CA,US,Domestic
+SBA,Santa Barbara,CA,US,Domestic
+SMR,Santa Marta,Colombia,CO,International
+SCL,Santiago,Chile,CL,International
+STI,Santiago,Dominican Republic,DO,International
+SDQ,Santo Domingo,Dominican Republic,DO,International
+SYX,Sanya,China,CN,International
+SLZ,Sao Luis,Brazil,MA,International
+GRU,Sao Paulo,Brazil,SP,International
+SAO,Sao Paulo,Brazil,BR,International
+CTS,Sapporo,Japan,JP,International
+SRQ,Sarasota/Bradenton,FL,US,Domestic
+YXE,Saskatoon,SK,CA,Domestic
+CIU,Sault Ste Marie,MI,US,Domestic
+SAV,Savannah,GA,US,Domestic
+SCR,Scandinavian Mountains Airport,Sweden,SE,International
+BFI,Seattle,WA,US,Domestic
+SEA,Seattle,WA,US,Domestic
+ICN,Seoul,Korea; Republic of,KR,International
+SEL,Seoul,South Korea,KR,International
+SVQ,Sevilla,Spain,ES,International
+PVG,Shanghai,China,CN,International
+SNN,Shannon,Ireland,IE,International
+SWA,Shantou,China,CN,International
+SHE,Shenyang,China,CN,International
+SZX,Shenzhen,China,CN,International
+SHV,Shreveport,LA,US,Domestic
+SIN,Singapore,Singapore,SG,International
+FSD,Sioux Falls,SD,US,Domestic
+SBN,South Bend,IN,US,Domestic
+SOU,Southampton,United Kingdom,GB,International
+TTS,Space Florida Launch and Landing Facility Airport,FL,US,Domestic
+SPU,Split,Croatia,HR,International
+GEG,Spokane,WA,US,Domestic
+SGF,Springfield,MO,US,Domestic
+STX,St Croix Island,"Virgin Islands, U.S.",VI,International
+SGU,St George,UT,US,Domestic
+YYT,St Johns,NL,CA,Domestic
+SKB,St Kitts,Saint Kitts and Nevis,KN,International
+CPS,St Louis,MO,US,Domestic
+STL,St Louis,MO,US,Domestic
+UVF,St Lucia,Saint Lucia,LC,International
+SXM,St Maarten,St. Maarten,SX,International
+STT,St Thomas Island,"Virgin Islands, U.S.",VI,International
+SVD,St Vincent,St Vincent Grenadine,VC,International
+SVG,Stavanger,Norway,NO,International
+ARN,Stockholm,Sweden,SE,International
+STO,Stockholm,Sweden,SE,International
+STR,Stuttgart,Germany,DE,International
+SYD,Sydney,Australia,NS,International
+SYR,Syracuse,NY,US,Domestic
+PPT,Tahiti,French Polynesia,PF,International
+TPE,Taipei,Taiwan,TW,International
+TYN,Taiyuan,China,CN,International
+TLH,Tallahassee,FL,US,Domestic
+TLL,Tallinn,Estonia,EE,International
+TPA,Tampa,FL,US,Domestic
+TAM,Tampico,Mexico,MX,International
+TNG,Tangier,Morocco,MA,International
+TAP,Tapachula,Mexico,MX,International
+TBS,Tbilisi,Georgia,GE,International
+TLV,Tel Aviv-Yafo,Israel,IL,International
+TFN,Tenerife,Spain,ES,International
+TFS,Tenerife,Spain,ES,International
+TPQ,Tepic,Mexico,MX,International
+THE,Teresina,Brazil,PI,International
+JTR,Thira,Greece,GR,International
+YQT,Thunder Bay,ON,CA,Domestic
+TSN,Tianjin,China,CN,International
+TIA,Tirana,Albania,AL,International
+NRT,Tokyo,Japan,JP,International
+OKO,Tokyo,Japan,JP,International
+HND,Tokyo,Japan,JP,International
+TYO,Tokyo Area Airports,Japan,JP,International
+YYZ,Toronto,ON,CA,Domestic
+TRC,Torreon,Mexico,MX,International
+TLS,Toulouse,France,FR,International
+TVC,Traverse City,MI,US,Domestic
+TRS,Trieste,Italy,IT,International
+TOS,Tromso,Norway,NO,International
+TRD,Trondheim,Norway,NO,International
+TRU,Trujillo,Peru,PE,International
+TUS,Tucson,AZ,US,Domestic
+TUC,Tucuman,Argentina,TU,International
+TUL,Tulsa,OK,US,Domestic
+TQO,Tulum,Mexico,MX,International
+TUN,Tunis,Tunisia,TN,International
+TUP,Tupelo,MS,US,Domestic
+TRN,Turin,Italy,IT,International
+TCL,Tuscaloosa,AL,US,Domestic
+TGZ,Tuxtla Gutierrez,Mexico,MX,International
+TWF,Twin Falls,ID,US,Domestic
+UDI,Uberlandia,Brazil,MG,International
+UBN,Ulaanbaatar,Mongolia,MN,International
+UME,Umea,Sweden,SE,International
+URC,Urumqi,China,CN,International
+EGE,Vail/Eagle,CO,US,Domestic
+VLD,Valdosta,GA,US,Domestic
+VLC,Valencia,Spain,ES,International
+YVR,Vancouver,BC,CA,Domestic
+VCE,Venice,Italy,IT,International
+VER,Veracruz,Mexico,MX,International
+VRN,Verona,Italy,IT,International
+YYJ,Victoria,BC,CA,Domestic
+VCV,Victorville,CA,US,Domestic
+VIE,Vienna,Austria,AT,International
+VGO,Vigo,Spain,ES,International
+VSA,Villahermosa,Mexico,MX,International
+VNO,Vilnius,Lithuania,LT,International
+VIX,Vitoria,Brazil,ES,International
+WAW,Warsaw,Poland,PL,International
+IAD,Washington,DC,US,Domestic
+DCA,Washington,DC,US,Domestic
+WAS,Washington Area Airports,DC,US,Domestic
+ATY,Watertown,SD,US,Domestic
+CWA,Wausau,WI,US,Domestic
+WEH,Weihai,China,CN,International
+WNZ,Wenzhou,China,CN,International
+PBI,West Palm Beach,FL,US,Domestic
+WYS,West Yellowstone,MT,US,Domestic
+HPN,White Plains,NY,US,Domestic
+ICT,Wichita,KS,US,Domestic
+XWA,Williston,ND,US,Domestic
+ILM,Wilmington,NC,US,Domestic
+YWG,Winnipeg,MB,CA,Domestic
+ORH,Worcester,MA,US,Domestic
+WRO,Wroclaw,Poland,PL,International
+WUH,Wuhan,China,CN,International
+XMN,Xiamen,China,CN,International
+YNT,Yantai,China,CN,International
+NSI,Yaounde,Cameroon,CM,International
+YZF,Yellowknife,NT,CA,Domestic
+EVN,Yerevan,Armenia,AM,International
+ZCL,Zacatecas,Mexico,MX,International
+ZAG,Zagreb,Croatia,HR,International
+ZNZ,Zanzibar,Tanzania,TZ,International
+CGO,Zhengzhou,China,CN,International
+ZUH,Zhuhai,China,CN,International
+ZRH,Zurich,Switzerland,CH,International
